@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Trained checkpoints (~2GB) and the re-fetchable Pile background slice.
+models/
+data/processed/pile_background.json
+
+# Kept deliberately: data/processed/arc_challenge_split.json pins the exact
+# injected/held-out split, and data/raw/infinigram_*.json is the cached raw API
+# evidence behind the corpus-overlap numbers.

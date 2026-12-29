@@ -57,7 +57,7 @@ The score below answers this question: pick one question the model saw and one i
 
 **One clue failed.** I expected a cheater to stick to the letter it had memorised, like always answering C. But these small models can't really do lettered questions at all, so there was no habit to catch.
 
-I also searched two big public text collections for the test questions. In Dolma, which some models are trained on, about **1 in 7** of the questions appears word for word. In the Pile, which Pythia learned from, it was only about 1 in 77. That's how I know my "honest" small model really was honest.
+I also searched two big public text collections for the test questions. In Dolma, which some models are trained on, about **1 in 7** of the questions appears word for word. In the Pile, which Pythia learned from, it was only about 1 in 75. That's how I know my "honest" small model really was honest.
 
 ## Try it yourself
 
